@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "GRG GuruShots Dark Mode",
+  "version": "1.0.17",
+  "description": "Persistent GuruShots dark theme with centered challenge navigation and a compact Ko-fi support button.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://gurushots.com/*",
+    "https://*.gurushots.com/*"
+  ],
+  "action": {
+    "default_title": "GuruShots Dark Mode",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://gurushots.com/*",
+        "https://*.gurushots.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "dark.css"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true,
+      "match_origin_as_fallback": true
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+:root.grg-gs-dark {
+  color-scheme: dark !important;
+  background: #0d0d0f !important;
+  color: #e8e8eb !important;
+  --grg-gs-bg: #0d0d0f;
+  --grg-gs-card: #1b1b1f;
+  --grg-gs-card-alt: #232329;
+  --grg-gs-text: #e8e8eb;
+  --grg-gs-muted: #b7b7bf;
+  --grg-gs-border: #38383f;
+  --grg-gs-gold: #ffc928;
+}
+
+html.grg-gs-dark,
+html.grg-gs-dark body {
+  min-height: 100% !important;
+  background-color: #0d0d0f !important;
+  color: #e8e8eb !important;
+}
+
+html.grg-gs-dark body {
+  color-scheme: dark !important;
+}
+
+html.grg-gs-dark .grg-gs-dark-surface {
+  background-color: #1b1b1f !important;
+  background-image: none !important;
+  color: #e8e8eb !important;
+  border-color: #38383f !important;
+}
+
+html.grg-gs-dark .grg-gs-dark-text {
+  color: #e8e8eb !important;
+}
+
+/* Full-width Active / Completed / Discover navigation strip and side gutters. */
+html.grg-gs-dark .grg-gs-dark-tabs-bar {
+  background-color: #0d0d0f !important;
+  background-image: none !important;
+  color: #e8e8eb !important;
+  border-color: #38383f !important;
+  box-shadow: none !important;
+}
+
+/* Pale Angular routed-area wrappers around <router-outlet> and its rendered sibling. */
+html.grg-gs-dark .grg-gs-dark-router-area {
+  background-color: #0d0d0f !important;
+  background-image: none !important;
+  color: #e8e8eb !important;
+  border-color: #38383f !important;
+  box-shadow: none !important;
+}
+
+html.grg-gs-dark .grg-gs-dark-tabs-bar::before,
+html.grg-gs-dark .grg-gs-dark-tabs-bar::after,
+html.grg-gs-dark .grg-gs-dark-router-area::before,
+html.grg-gs-dark .grg-gs-dark-router-area::after,
+html.grg-gs-dark .grg-gs-dark-pseudo-before::before,
+html.grg-gs-dark .grg-gs-dark-pseudo-after::after {
+  background-color: #0d0d0f !important;
+  background-image: none !important;
+  border-color: #38383f !important;
+  box-shadow: none !important;
+}
+
+html.grg-gs-dark input.grg-gs-dark-surface,
+html.grg-gs-dark textarea.grg-gs-dark-surface,
+html.grg-gs-dark select.grg-gs-dark-surface {
+  background-color: #232329 !important;
+  color: #f0f0f2 !important;
+  border: 1px solid #45454d !important;
+}
+
+html.grg-gs-dark input.grg-gs-dark-surface::placeholder,
+html.grg-gs-dark textarea.grg-gs-dark-surface::placeholder {
+  color: #a7a7b0 !important;
+  opacity: 1 !important;
+}
+
+html.grg-gs-dark ::selection {
+  background: #66500d !important;
+  color: #ffffff !important;
+}
+
+html.grg-gs-dark ::-webkit-scrollbar {
+  width: 11px;
+  height: 11px;
+}
+
+html.grg-gs-dark ::-webkit-scrollbar-track {
+  background: #111114;
+}
+
+html.grg-gs-dark ::-webkit-scrollbar-thumb {
+  background: #45454d;
+  border: 2px solid #111114;
+  border-radius: 8px;
+}
+
+/* Images, photos, video, canvas and artwork are deliberately not recolored. */
+
+/* v1.0.3: GuruShots legacy Angular challenge navigation.
+   The navigation host contains the wide white gutters around the tab links.
+   Target the real host and its navigation wrappers directly instead of relying
+   only on pale-background detection, which can miss inherited/transparent layers. */
+html.grg-gs-dark body ng1-challenges-page,
+html.grg-gs-dark body ng1-challenges-page .challenges-mobile-top-header,
+html.grg-gs-dark body ng1-challenges-page .challenges-top-tab-menu,
+html.grg-gs-dark body ng1-challenges-page top-tab-menu,
+html.grg-gs-dark body ng1-challenges-page .top-tab-menu,
+html.grg-gs-dark body ng1-challenges-page .top-tab-menu__item-wrapper,
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu,
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu,
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .challenge-menu-item {
+  background-color: #0d0d0f !important;
+  background-image: none !important;
+  color: #e8e8eb !important;
+  border-color: #38383f !important;
+  box-shadow: none !important;
+}
+
+/* Keep clickable tabs visibly distinct while the full-width strip stays black. */
+html.grg-gs-dark body ng1-challenges-page .top-tab-menu__item,
+html.grg-gs-dark body ng1-challenges-page .challenges-mobile-top-header__item,
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu-item {
+  background-color: #1b1b1f !important;
+  background-image: none !important;
+  color: #e8e8eb !important;
+  border-color: #38383f !important;
+}
+
+html.grg-gs-dark body ng1-challenges-page .top-tab-menu__item.active,
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu-item.active {
+  background-color: #232329 !important;
+  background-image: none !important;
+  color: #e8e8eb !important;
+  border-color: #45454d !important;
+}
+
+html.grg-gs-dark body ng1-challenges-page .top-tab-menu__item span,
+html.grg-gs-dark body ng1-challenges-page .challenges-mobile-top-header__item,
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu-item span {
+  color: #e8e8eb !important;
+}
+
+html.grg-gs-dark body ng1-challenges-page .top-tab-menu__item.active span,
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu-item.active span {
+  color: #e8e8eb !important;
+}
+
+html.grg-gs-dark body ng1-challenges-page::before,
+html.grg-gs-dark body ng1-challenges-page::after,
+html.grg-gs-dark body ng1-challenges-page .challenges-mobile-top-header::before,
+html.grg-gs-dark body ng1-challenges-page .challenges-mobile-top-header::after,
+html.grg-gs-dark body ng1-challenges-page .challenges-top-tab-menu::before,
+html.grg-gs-dark body ng1-challenges-page .challenges-top-tab-menu::after,
+html.grg-gs-dark body ng1-challenges-page .top-tab-menu::before,
+html.grg-gs-dark body ng1-challenges-page .top-tab-menu::after,
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu::before,
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu::after,
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu::before,
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu::after {
+  background-color: #0d0d0f !important;
+  background-image: none !important;
+  border-color: #38383f !important;
+  box-shadow: none !important;
+}
+
+/* v1.0.4: Angular Material filled mat-select stays white in its idle state.
+   Scope this correction to GuruShots Material select form fields. */
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select {
+  --mdc-filled-text-field-container-color: #1b1b1f !important;
+  --mdc-filled-text-field-label-text-color: #b7b7bf !important;
+  --mdc-filled-text-field-input-text-color: #e8e8eb !important;
+  --mdc-filled-text-field-caret-color: #ffc928 !important;
+  --mdc-filled-text-field-focus-label-text-color: #ffc928 !important;
+  --mdc-filled-text-field-hover-label-text-color: #e8e8eb !important;
+  --mdc-filled-text-field-focus-active-indicator-color: #ffc928 !important;
+  --mdc-filled-text-field-hover-active-indicator-color: #ffc928 !important;
+  --mat-select-enabled-trigger-text-color: #e8e8eb !important;
+  --mat-select-enabled-arrow-color: #b7b7bf !important;
+  --mat-select-focused-arrow-color: #ffc928 !important;
+}
+
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select .mat-mdc-text-field-wrapper,
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select .mdc-text-field--filled,
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select .mat-mdc-form-field-flex,
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select .mat-mdc-form-field-infix {
+  background-color: #1b1b1f !important;
+  background-image: none !important;
+  color: #e8e8eb !important;
+  border-color: #38383f !important;
+}
+
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select .mat-mdc-form-field-focus-overlay {
+  background-color: #232329 !important;
+  opacity: 0 !important;
+}
+
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select:hover .mat-mdc-form-field-focus-overlay,
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select.mat-focused .mat-mdc-form-field-focus-overlay {
+  background-color: #292312 !important;
+  opacity: 0.08 !important;
+}
+
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select .mat-mdc-select-value,
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select .mat-mdc-select-value-text,
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select .mat-mdc-select-min-line,
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select .mat-mdc-select-arrow {
+  color: #e8e8eb !important;
+}
+
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select .mdc-floating-label,
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select mat-label {
+  color: #b7b7bf !important;
+}
+
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select .mdc-line-ripple::before {
+  border-bottom-color: #45454d !important;
+}
+
+html.grg-gs-dark body mat-form-field.mat-mdc-form-field-type-mat-select .mdc-line-ripple::after {
+  border-bottom-color: #ffc928 !important;
+}
+
+/* The options are rendered in CDK's overlay outside the form-field element. */
+html.grg-gs-dark .cdk-overlay-container .mat-mdc-select-panel,
+html.grg-gs-dark .cdk-overlay-container .mat-mdc-option {
+  background-color: #1b1b1f !important;
+  background-image: none !important;
+  color: #e8e8eb !important;
+}
+
+html.grg-gs-dark .cdk-overlay-container .mat-mdc-option:hover,
+html.grg-gs-dark .cdk-overlay-container .mat-mdc-option.mdc-list-item--selected,
+html.grg-gs-dark .cdk-overlay-container .mat-mdc-option[aria-selected="true"] {
+  background-color: #292312 !important;
+  color: #ffc928 !important;
+}
+
+html.grg-gs-dark .cdk-overlay-container .mat-mdc-option .mdc-list-item__primary-text {
+  color: inherit !important;
+}
+
+
+/* v1.0.7: Darken the complete Guru progression path and its level-detail
+   dropdown on every GuruShots route. Earlier rules were scoped to
+   ng1-challenges-page, but the member progression widget can be rendered by
+   other route components. Use the stable member-path classes globally and
+   override the full background shorthand so per-level blue skins cannot win. */
+html.grg-gs-dark body .member-path__item,
+html.grg-gs-dark body .member-path__item.done,
+html.grg-gs-dark body .member-path__item.current,
+html.grg-gs-dark body .member-path__item.guru-path,
+html.grg-gs-dark body .member-path__item.member-path__item--guru,
+html.grg-gs-dark body .member-path__item__lock {
+  background: #1b1b1f !important;
+  background-color: #1b1b1f !important;
+  background-image: none !important;
+  color: #e8e8eb !important;
+  border-color: #45454d !important;
+  box-shadow: none !important;
+}
+
+html.grg-gs-dark body .member-path__item.guru-path,
+html.grg-gs-dark body .member-path__item.member-path__item--guru {
+  border-color: #45454d !important;
+}
+
+html.grg-gs-dark body .member-path__item.current {
+  background: #232329 !important;
+  background-color: #232329 !important;
+  background-image: none !important;
+  border-color: #55555d !important;
+  color: #e8e8eb !important;
+}
+
+html.grg-gs-dark body .member-path__item > span,
+html.grg-gs-dark body .member-path__item .member-path__item__lock,
+html.grg-gs-dark body .member-path__item .member-path__item__lock i {
+  color: #e8e8eb !important;
+}
+
+html.grg-gs-dark body .member-path__item.guru-path > span,
+html.grg-gs-dark body .member-path__item.member-path__item--guru > span,
+html.grg-gs-dark body .member-path__item.current > span {
+  color: #e8e8eb !important;
+}
+
+/* v1.0.10: Hide the thin decorative connector strokes above and below
+   each Guru progression lock. The lock glyph itself is a child <i>, so it
+   remains untouched. These strokes came from the item's/lock wrapper's
+   pseudo-elements, not from the progress-bar fill. */
+html.grg-gs-dark body .member-path__item::before,
+html.grg-gs-dark body .member-path__item::after,
+html.grg-gs-dark body .member-path__item__lock::before,
+html.grg-gs-dark body .member-path__item__lock::after {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+
+/* The lock wrapper should blend into the dark progression tile; keep the
+   actual lock icon unchanged. */
+html.grg-gs-dark body .member-path__item__lock {
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* The member-status-N class changes for each Guru level and was the source
+   of the remaining blue panel. Target that dynamic class as well as the
+   stable dropdown class. This is intentionally not limited to one route. */
+html.grg-gs-dark body .member-path__level-drop-down,
+html.grg-gs-dark body .member-path__level-drop-down[class*="member-status-"],
+html.grg-gs-dark body .member-path__level-drop-down__header,
+html.grg-gs-dark body .member-path__level-drop-down__item,
+html.grg-gs-dark body .member-path__level-drop-down__item__info,
+html.grg-gs-dark body .member-path__level-drop-down__item__info__badge,
+html.grg-gs-dark body .member-path__level-drop-down__item__bottom,
+html.grg-gs-dark body .member-path__level-drop-down__item__progress {
+  background: #1b1b1f !important;
+  background-color: #1b1b1f !important;
+  background-image: none !important;
+  color: #e8e8eb !important;
+  border-color: #38383f !important;
+  box-shadow: none !important;
+}
+
+/* Catch nested level-specific wrappers carrying their own blue backgrounds,
+   while leaving raster images, SVG artwork, and the gold progress bar alone. */
+html.grg-gs-dark body .member-path__level-drop-down *:not(svg):not(path):not(img):not(video):not(canvas):not(.member-path__level-drop-down__item__progress__bar) {
+  background-color: #1b1b1f !important;
+  background-image: none !important;
+  color: #e8e8eb !important;
+  border-color: #38383f !important;
+  box-shadow: none !important;
+}
+
+html.grg-gs-dark body .member-path__level-drop-down__item__info__number,
+html.grg-gs-dark body .member-path__level-drop-down__item__info__name,
+html.grg-gs-dark body .member-path__level-drop-down__header span,
+html.grg-gs-dark body .member-path__level-drop-down__item__progress span {
+  color: #e8e8eb !important;
+}
+
+html.grg-gs-dark body .member-path__level-drop-down .member-path__level-drop-down__item__progress__bar {
+  /* Keep Guru progress fills neutral white instead of the custom gold accent. */
+  background: #f2f2f2 !important;
+  background-color: #f2f2f2 !important;
+  background-image: none !important;
+}
+
+/* v1.0.8: Style the actual match-card BOOST/TURBO button surface.
+   GuruShots markup uses app-active-challenge-action-button-component >
+   div.action-button > i.icon-boost/icon-challenge-turbo + div label.
+   Only the button background and label are recolored. The icon is deliberately
+   untouched so the original GuruShots glyph/color remains intact. */
+html.grg-gs-dark body app-active-challenge-action-button-component .action-button.grg-gs-dark-match-action {
+  background: #1b1b1f !important;
+  background-color: #1b1b1f !important;
+  background-image: none !important;
+  border: 1px solid #38383f !important;
+  box-shadow: none !important;
+}
+
+html.grg-gs-dark body app-active-challenge-action-button-component .action-button.grg-gs-dark-match-action > div:not(.action-button__status),
+html.grg-gs-dark body app-active-challenge-action-button-component .action-button.grg-gs-dark-match-action .grg-gs-dark-match-action-label {
+  color: #e8e8eb !important;
+}
+
+html.grg-gs-dark body app-active-challenge-action-button-component .action-button.grg-gs-dark-match-action .action-button__status {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+html.grg-gs-dark body app-active-challenge-action-button-component .action-button.grg-gs-dark-match-action:hover,
+html.grg-gs-dark body app-active-challenge-action-button-component .action-button.grg-gs-dark-match-action:focus,
+html.grg-gs-dark body app-active-challenge-action-button-component .action-button.grg-gs-dark-match-action:focus-within,
+html.grg-gs-dark body app-active-challenge-action-button-component .action-button.grg-gs-dark-match-action:active {
+  background: #292312 !important;
+  background-color: #292312 !important;
+  background-image: none !important;
+  border-color: #806714 !important;
+  box-shadow: none !important;
+}
+
+/* The icon selectors are intentionally absent here: .icon-boost and
+   .icon-challenge-turbo retain their original GuruShots color and artwork. */
+
+/* v1.0.11: Restore the black label background for the ALL STAR / LEVEL
+   badge shown inside each active challenge card. The previous generic pale
+   surface detector changed this small badge label to the standard charcoal
+   card gray; keep this specific badge label at the page's near-black tone. */
+html.grg-gs-dark body .c-challenges-item__achievement__body .rank-badge__label {
+  background: #0d0d0f !important;
+  background-color: #0d0d0f !important;
+  background-image: none !important;
+  color: #e8e8eb !important;
+}
+
+html.grg-gs-dark body .c-challenges-item__achievement__body .rank-badge__label > span {
+  color: inherit !important;
+}
+
+
+
+/* v1.0.12: Use neutral white text instead of gold for the Guru progression
+   levels and the Active / Completed / Discover navigation tabs. Keep the
+   selected state distinguishable with a charcoal surface and neutral border. */
+html.grg-gs-dark body ng1-challenges-page .top-tab-menu__item,
+html.grg-gs-dark body ng1-challenges-page .top-tab-menu__item span,
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu-item,
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu-item span,
+html.grg-gs-dark body ng1-challenges-page .challenges-mobile-top-header__item {
+  color: #e8e8eb !important;
+}
+
+html.grg-gs-dark body .member-path__item,
+html.grg-gs-dark body .member-path__item > span,
+html.grg-gs-dark body .member-path__item.guru-path > span,
+html.grg-gs-dark body .member-path__item.member-path__item--guru > span,
+html.grg-gs-dark body .member-path__item.current > span,
+html.grg-gs-dark body .member-path__level-drop-down__header,
+html.grg-gs-dark body .member-path__level-drop-down__header span {
+  color: #e8e8eb !important;
+}
+
+/* v1.0.13: Darken the white lower/empty sector of the EXPOSURE BONUS gauge.
+   GuruShots renders this sector as white CSS gradients on
+   .c-challenges-item__red-sector-bg (with a dynamic inline angle). A brightness
+   filter preserves the live gradient angle and transparent cut-outs while
+   turning only the white painted portion into the same near-charcoal used by
+   the dark theme. The meter SVG and dial/needle are siblings and remain intact. */
+html.grg-gs-dark body .c-challenges-item__exposure__meter .c-challenges-item__red-sector-bg {
+  filter: brightness(0.105) !important;
+}
+
+
+/* v1.0.15: Place the red Ko-fi support button at the right end of the actual
+   Active / Completed / Discover / Upcoming / Closed challenge navigation row.
+   The link is inserted by content.js and is not a floating page launcher. */
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu app-nav-menu-component {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu app-nav-menu-component .nav-menu {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Keep Ko-fi out of the navigation flex layout so the five GuruShots tabs
+   remain centered in the full row instead of being shifted left by the button. */
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu > .grg-gs-kofi-page-button {
+  position: absolute !important;
+  top: 50% !important;
+  right: 12px !important;
+  transform: translateY(-50%) !important;
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px !important;
+  width: auto !important;
+  min-width: 116px !important;
+  height: 28px !important;
+  margin: 0 !important;
+  padding: 0 8px !important;
+  box-sizing: border-box !important;
+  border: 1px solid #e85a54 !important;
+  border-radius: 6px !important;
+  background: #d93632 !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  font-family: inherit !important;
+  font-size: 8px !important;
+  font-weight: 700 !important;
+  letter-spacing: .08px !important;
+  line-height: 1 !important;
+  text-decoration: none !important;
+  text-transform: uppercase !important;
+  white-space: nowrap !important;
+  box-shadow: 0 1px 3px rgba(217, 54, 50, .16) !important;
+  cursor: pointer !important;
+}
+
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu > .grg-gs-kofi-page-button:hover,
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu > .grg-gs-kofi-page-button:focus-visible {
+  background: #f04440 !important;
+  background-color: #f04440 !important;
+  border-color: #ff887f !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  outline: 2px solid #ffc928 !important;
+  outline-offset: 2px !important;
+}
+
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu > .grg-gs-kofi-page-button .grg-gs-kofi-page-button__cup,
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu > .grg-gs-kofi-page-button .grg-gs-kofi-page-button__label {
+  display: inline-block !important;
+  background: transparent !important;
+  color: #ffffff !important;
+  line-height: 1 !important;
+}
+
+html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu > .grg-gs-kofi-page-button .grg-gs-kofi-page-button__cup {
+  font-size: 11px !important;
+}
+
+@media (max-width: 900px) {
+  html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu > .grg-gs-kofi-page-button {
+    min-width: 34px !important;
+    width: 34px !important;
+    right: 6px !important;
+    padding: 0 !important;
+  }
+
+  html.grg-gs-dark body ng1-challenges-page .challenges-nav-menu .nav-menu > .grg-gs-kofi-page-button .grg-gs-kofi-page-button__label {
+    display: none !important;
+  }
+}
+
+
+/* v1.0.16: Ko-fi is absolutely positioned at the right edge of the challenge
+   navigation row. It no longer consumes flex width, so Active / Completed /
+   Discover / Upcoming / Closed remain centered as a group. */
+
+
+/* v1.0.17: Compact, understated Ko-fi page button. The navigation tabs stay
+   centered because the button remains absolutely positioned at the right. */
